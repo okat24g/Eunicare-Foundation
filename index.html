@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eunicare foundation - Special Needs Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+        }
+        
+        .btn-primary {
+            background-color: #3b82f6;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-4 px-6 md:px-12 lg:px-24">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center">
+                <i data-feather="sun" class="text-blue-500 mr-2"></i>
+                <span class="text-2xl font-bold text-blue-600">Eunicare Foundation</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-800 font-medium hover:text-blue-500">Home</a>
+                <a href="#services" class="text-gray-800 font-medium hover:text-blue-500">Services</a>
+                <a href="#about" class="text-gray-800 font-medium hover:text-blue-500">About</a>
+                <a href="#blog" class="text-gray-800 font-medium hover:text-blue-500">Blog</a>
+                <a href="#contact" class="text-gray-800 font-medium hover:text-blue-500">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 px-6 md:px-12 lg:px-24">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">Empowering Special Needs Children</h1>
+                <p class="text-xl mb-8">Personalized learning programs designed to help children with learning disabilities reach their full potential.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="btn-primary text-white px-8 py-3 rounded-full font-medium">Get Started</a>
+                    <a href="#services" class="bg-white text-blue-600 px-8 py-3 rounded-full font-medium">Learn More</a>
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <img src="http://static.photos/education/1024x576/1" alt="Happy children learning" class="rounded-lg shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-6 md:px-12 lg:px-24 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Our Specialized Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="book-open" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Individualized Learning Plans</h3>
+                    <p class="text-gray-600">Customized education plans tailored to each child's unique needs and learning style.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="users" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Social Skills Development</h3>
+                    <p class="text-gray-600">Programs to help children build meaningful relationships and improve communication.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="activity" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Occupational Therapy</h3>
+                    <p class="text-gray-600">Helping children develop the skills needed for daily living and independence.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="speech" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Speech & Language Therapy</h3>
+                    <p class="text-gray-600">Specialized support for children with communication challenges.</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="heart" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Behavioral Support</h3>
+                    <p class="text-gray-600">Positive behavior strategies to help children thrive in all environments.</p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="home" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Parent Training</h3>
+                    <p class="text-gray-600">Resources and training to support families in their child's development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 md:px-12 lg:px-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0 md:pr-12">
+                <img src="http://static.photos/people/1024x576/2" alt="Teacher with children" class="rounded-lg shadow-xl">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Approach to Special Needs Education</h2>
+                <p class="text-gray-600 mb-6">At Bright Minds Academy, we believe every child deserves the opportunity to learn and grow in an environment that understands and nurtures their unique abilities.</p>
+                <p class="text-gray-600 mb-8">Our team of certified special education professionals uses evidence-based practices to create engaging, multisensory learning experiences that help children with learning disabilities succeed.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="btn-primary text-white px-8 py-3 rounded-full font-medium">Meet Our Team</a>
+                    <a href="#" class="border border-blue-500 text-blue-600 px-8 py-3 rounded-full font-medium">Our Success Stories</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-6 md:px-12 lg:px-24 bg-blue-600 text-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center">What Parents Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white bg-opacity-10 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300"></i>
+                    </div>
+                    <p class="mb-6 italic">"Bright Minds has transformed our son's learning experience. He's more confident and engaged than ever before."</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/200x200/1" alt="Sarah Johnson" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sarah Johnson</h4>
+                            <p class="text-sm opacity-80">Parent of 8-year-old with dyslexia</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white bg-opacity-10 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300"></i>
+                    </div>
+                    <p class="mb-6 italic">"The occupational therapy program has made such a difference in our daughter's daily life. She's gaining independence every day."</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/200x200/2" alt="Michael Chen" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Michael Chen</h4>
+                            <p class="text-sm opacity-80">Parent of 6-year-old with autism</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white bg-opacity-10 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300 mr-1"></i>
+                        <i data-feather="star" class="text-yellow-300"></i>
+                    </div>
+                    <p class="mb-6 italic">"The parent training sessions gave us tools we didn't know we needed. Our whole family has benefited from Bright Minds."</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/200x200/3" alt="Lisa Rodriguez" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Lisa Rodriguez</h4>
+                            <p class="text-sm opacity-80">Parent of 10-year-old with ADHD</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 px-6 md:px-12 lg:px-24 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">Latest From Our Blog</h2>
+                <a href="#" class="text-blue-600 font-medium hover:underline">View All Articles</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <article class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="http://static.photos/education/640x360/4" alt="Child reading" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <span>June 15, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Understanding Dyslexia: Signs and Strategies</h3>
+                        <p class="text-gray-600 mb-4">Learn how to recognize early signs of dyslexia and discover effective strategies to support your child's reading journey.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Read More</a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 2 -->
+                <article class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="http://static.photos/education/640x360/5" alt="Children playing" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <span>May 28, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>7 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Creating Sensory-Friendly Spaces at Home</h3>
+                        <p class="text-gray-600 mb-4">Practical tips for designing home environments that support children with sensory processing challenges.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Read More</a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 3 -->
+                <article class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="http://static.photos/education/640x360/6" alt="Teacher and student" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <span>May 10, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>4 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Power of Positive Reinforcement</h3>
+                        <p class="text-gray-600 mb-4">How positive behavior support techniques can transform learning experiences for children with special needs.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:underline">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-20 px-6 md:px-12 lg:px-24 bg-gray-50">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="md:flex">
+                <div class="md:w-1/2 bg-blue-600 text-white p-12">
+                    <h2 class="text-3xl font-bold mb-4">Ready to Get Started?</h2>
+                    <p class="mb-6">Schedule a free consultation to discuss your child's needs and how we can help.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i data-feather="phone" class="mr-3"></i>
+                            <span>(555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="mail" class="mr-3"></i>
+                            <span>hello@brightminds.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="map-pin" class="mr-3"></i>
+                            <span>123 Learning Lane, Education City</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-12">
+                    <h3 class="text-2xl font-bold mb-6">Contact Us</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 mb-2">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 mb-2">How can we help?</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary text-white w-full py-3 rounded-lg font-medium">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-6 md:px-12 lg:px-24">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center mb-4">
+                    <i data-feather="sun" class="text-blue-500 mr-2"></i>
+                    <span class="text-2xl font-bold">Bright Minds</span>
+                </div>
+                <p class="text-gray-400">Empowering children with learning disabilities to reach their full potential.</p>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white">Home</a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-white">Services</a></li>
+                    <li><a href="#about" class="text-gray-400 hover:text-white">About</a></li>
+                    <li><a href="#blog" class="text-gray-400 hover:text-white">Blog</a></li>
+                    <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4">Services</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white">Learning Plans</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Speech Therapy</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Occupational Therapy</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Social Skills</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white">Parent Training</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4">Connect With Us</h3>
+                <div class="flex space-x-4 mb-4">
+                    <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-600">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-400">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-pink-600">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-red-600">
+                        <i data-feather="youtube"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400">Subscribe to our newsletter</p>
+                <div class="flex mt-2">
+                    <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-900 w-full">
+                    <button class="bg-blue-600 px-4 rounded-r-lg hover:bg-blue-700">
+                        <i data-feather="send"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+            <p>© 2023 Bright Minds Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
